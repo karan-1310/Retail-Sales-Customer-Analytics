@@ -1,0 +1,3 @@
+Top category by revenue: Electronics.
+Lowest revenue region: East.
+Avg revenue growth (last 3 months): 12.48%.
