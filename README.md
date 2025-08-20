@@ -23,7 +23,3 @@ Outputs are saved in `outputs/`:
 - `rfm_scores.csv`, `clusters_summary.csv`, `monthly_kpis.csv`
 - `executive_summary.txt`
 
-## Interview highlights
-- Why RFM is intuitive for business teams
-- Why **K=4** (interpretability & segment balance)
-- **MA(3)** as a reasonable baseline forecast before ARIMA/ES
